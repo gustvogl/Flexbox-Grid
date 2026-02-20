@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haruy Sushi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Barlow', sans-serif; color: #222222; }
+        /* Cor vermelha original do seu projeto */
+        .text-haruy-red { color: #ca3c3f; }
+        .bg-haruy-red { background-color: #ca3c3f; }
+        /* Cor do footer original */
+        .bg-haruy-dark { background-color: #333333; }
+    </style>
+</head>
+
+<body class="bg-white">
+
+    <header class="w-full bg-white mt-10 md:mt-20">
+        <nav class="container mx-auto px-4">
+            <div class="flex flex-col items-center">
+                <img src="img/logo.png" alt="logo" class="mb-4">
+                
+                <button id="menu-btn" class="md:hidden text-2xl font-bold mb-4 uppercase tracking-widest">
+                    ☰ Menu
+                </button>
+
+                <ul id="menu-links" class="hidden md:flex flex-col md:flex-row list-none p-0 font-bold space-y-4 md:space-y-0 md:space-x-8 text-center">
+                    <li><a href="#cardapio" class="hover:text-[#ca3c3f] transition">CARDÁPIO</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <section class="w-full mt-10">
+        <div class="container mx-auto flex flex-col md:flex-row items-center justify-center gap-8">
+            <div class="w-full md:w-[45%] px-10 md:px-20 text-center md:text-left">
+                <p class="text-[26px] md:text-[40px] leading-tight mb-6">
+                    O verdadeiro sabor da cozinha japonesa
+                </p>
+                <a href="#cardapio" class="inline-block border border-[#333333] rounded-[14px] py-4 px-8 text-xl hover:text-white hover:bg-zinc-800 transition">
+                    VEJA O CARDÁPIO
+                </a>
+            </div>
+            <div class="w-full md:w-[45%] flex justify-center">
+                <img src="img/banner.png" alt="prato" class="w-[90%] max-w-full">
+            </div>
+        </div>
+    </section>
+
+    <section id="cardapio" class="max-w-[700px] mx-auto mt-24 px-4 pt-12 border-t border-dashed border-[#999999]">
+        <h1 class="text-4xl font-normal mb-8">Cardápio</h1>
+        
+        <div class="text-haruy-red text-2xl mb-4 mt-12">Sushi & Sashimi</div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-6">
+            
+            <div class="py-4 border-b border-gray-50 md:border-none">
+                <div class="flex justify-between items-baseline">
+                    <span class="font-bold text-lg">Combinado Sushi</span>
+                    <span class="text-haruy-red text-xs">R$ 29,00</span>
+                </div>
+                <p class="text-[#999999] text-xs mt-1 uppercase">10 Sashimis Variados, 10 Uramakis Filadélfia e 10 Uramakis</p>
+            </div>
+
+            <div class="py-4 border-b border-gray-50 md:border-none">
+                <div class="flex justify-between items-baseline">
+                    <span class="font-bold text-lg">Combinado Hot</span>
+                    <span class="text-haruy-red text-xs">R$ 75,00</span>
+                </div>
+                <p class="text-[#999999] text-xs mt-1 uppercase">10 Sashimis Variados, 10 Uramakis Filadélfia e 10 Uramakis</p>
+            </div>
+
+            <div class="py-4 border-b border-gray-50 md:border-none">
+                <div class="flex justify-between items-baseline">
+                    <span class="font-bold text-lg">Combinado Sushi</span>
+                    <span class="text-haruy-red text-xs">R$ 55,00</span>
+                </div>
+                <p class="text-[#999999] text-xs mt-1 uppercase">10 Sashimis Variados, 10 Uramakis Filadélfia e 10 Uramakis</p>
+            </div>
+
+            <div class="py-4">
+                <div class="flex justify-between items-baseline">
+                    <span class="font-bold text-lg">Combinado Yakissoba</span>
+                    <span class="text-haruy-red text-xs">R$ 45,00</span>
+                </div>
+                <p class="text-[#999999] text-xs mt-1 uppercase">10 Sashimis Variados, 10 Uramakis Filadélfia e 10 Uramakis</p>
+            </div>
+        </div>
+
+        <div class="text-haruy-red text-2xl mb-4 mt-12">Bebidas</div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-x-12">
+            <div class="py-4">
+                <div class="flex justify-between items-baseline">
+                    <span class="font-bold text-lg">Refrigerante</span>
+                    <span class="text-haruy-red text-xs">R$ 8,00</span>
+                </div>
+                <p class="text-[#999999] text-xs mt-1 uppercase">Lata (coca-cola, guaraná)</p>
+            </div>
+            <div class="py-4">
+                <div class="flex justify-between items-baseline">
+                    <span class="font-bold text-lg">Água</span>
+                    <span class="text-haruy-red text-xs">R$ 4,00</span>
+                </div>
+                <p class="text-[#999999] text-xs mt-1 uppercase">Garrafa 500ml</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="mt-24 bg-haruy-dark text-white text-center py-12 px-4 text-sm leading-relaxed">
+        <h3 class="text-xl font-bold mb-4">Haruy Sushi</h3>
+        <p>Rua Prof. Toledo, 500, centro - Sorocaba</p>
+        <p>WhatsApp: (15) 98765-4321</p>
+        <p>Aberto todos os dias das 14h às 23h</p>
+    </footer>
+
+    <a href="https://wa.me/5515997962450" target="_blank" class="fixed right-5 bottom-5">
+        <img src="img/whatsapp.png" alt="whatsapp" class="h-[60px]">
+    </a>
+
+    <script>
+        const btn = document.getElementById('menu-btn');
+        const links = document.getElementById('menu-links');
+
+        btn.addEventListener('click', () => {
+            links.classList.toggle('hidden');
+            links.classList.toggle('flex');
+        });
+    </script>
+</body>
+</html>
